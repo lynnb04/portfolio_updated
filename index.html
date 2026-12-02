@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Lynn Bolderman</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Hidden radio buttons switch tabs with CSS only, no JavaScript -->
+  <input type="radio" name="tab" id="tab-home" checked>
+  <input type="radio" name="tab" id="tab-work">
+  <input type="radio" name="tab" id="tab-about">
+  <input type="radio" name="tab" id="tab-contact">
+  <!-- Light / dark mode switch -->
+  <input type="checkbox" id="mode">
+
+  <div class="site">
+    <div class="frame">
+      <header class="top">
+        <!-- Folder tab on the left, holds the logo / name -->
+        <div class="folder">
+          <div class="logo">Lynn<br>Bolderman</div>
+        </div>
+        <svg class="notch" viewBox="0 0 48 64" width="48" height="64" aria-hidden="true">
+          <path class="fill" d="M0,0 H10 C17,0 20,1.25 23,6.25 L33,36.25 C36,41.25 39,42.5 48,42.5 V64 H0 Z"/>
+          <path class="line" d="M0,0.75 H10 C17,0.75 20,2 23,7 L33,37 C36,42 39,43.25 48,43.25"/>
+        </svg>
+
+        <!-- Pill tabs on the right -->
+        <nav class="tabs">
+          <label for="tab-home" class="tab home">Home</label>
+          <label for="tab-work" class="tab work">Projecten</label>
+          <label for="tab-about" class="tab about">Over Mij</label>
+          <label for="tab-contact" class="tab contact">Contact</label>
+          <label for="mode" class="mode" title="Switch light / dark mode"><span class="sr">Dark mode</span></label>
+        </nav>
+      </header>
+
+      <main class="pages">
+        <section class="page home"><!-- Home content goes here -->
+          <div class="hero">
+          <div class="intro">
+              <h1>Een creatieve blik op <span class="hl">webdevelopment.</span></h1>
+              <p class="lead">Leuk dat je een kijkje neemt op mijn portfolio! Ik ben vierdejaars student Communication &amp; Multimedia Design aan de Hogeschool van Amsterdam. Ik haal veel energie uit het ontwerpen en bouwen van creatieve, gebruiksvriendelijke en interactieve digitale ervaringen. Van UX-oplossingen tot vloeiende animaties: ik vind het geweldig om ontwerpen tot leven te brengen in code.</p>
+              <p>Ik ben op zoek naar een frontend design &amp; development stage waar ik mijn vaardigheden kan ontwikkelen en bijdragen aan inspirerende projecten.</p>
+              <!-- This label opens the Contact tab, no JavaScript needed -->
+              <p class="cta">Ben of ken jij een stageplek? <label for="tab-contact" class="cta-link">Neem contact met me op!</label></p>
+            </div>
+            <figure class="portrait">
+              <img src="images/hond.jpg" alt="Lynn op de bank met een zwarte hond" width="900" height="1200">
+            </figure>
+          </div>
+        </section>
+
+        <section class="page work"><!-- Work content goes here -->
+          <h2>Projecten</h2>
+          <div class="cards">
+            <a class="card" href="https://glossary.interfacingthehybridcity.nl/" target="_blank" rel="noopener">
+              <span class="kind">Freelance opdracht</span>
+              <span class="title">Glossary: (Inter)facing the Hybrid City</span>
+              <span class="summary">Een online woordenlijst voor het onderzoeksproject (Inter)facing the Hybrid City. Ruim zestig begrippen over de hybride stad, zoals Interface en Liminal Space, uitgedrukt in interactieve animaties die de betekenis uitbeelden. Begonnen als Meesterproef tijdens mijn minor, daarna doorgezet als stage en nu freelance opdracht. Gebouwd met Astro.</span>
+              <span class="url">glossary.interfacingthehybridcity.nl <span aria-hidden="true">&#8599;</span></span>
+            </a>
+            <a class="card" href="https://lynnb04.github.io/WDD-Blog/" target="_blank" rel="noopener">
+              <span class="kind">Minor</span>
+              <span class="title">Web Design &amp; Development</span>
+              <span class="summary">Mijn blog over de minor: leerdoelen, zeven projecten (van een karaoke-app met de Deezer API tot de Meesterproef), samenvattingen van elf Weekly Nerd-gastcolleges en een reflectie op wat ik heb geleerd.</span>
+              <span class="url">lynnb04.github.io/WDD-Blog <span aria-hidden="true">&#8599;</span></span>
+            </a>
+            <a class="card" href="https://lynnb04.github.io/FED2025/" target="_blank" rel="noopener">
+              <span class="kind">Vak</span>
+              <span class="title">Frontend Development</span>
+              <span class="summary">Een nagebouwde homepage van Sostrene Grene in HTML en CSS, met een seizoensbanner, categorietegels, trending producten, een kersttijdlijn en een nieuwsbriefformulier.</span>
+              <span class="url">lynnb04.github.io/FED2025 <span aria-hidden="true">&#8599;</span></span>
+            </a>
+          </div>
+        </section>
+
+        <section class="page about"><!-- About Me content goes here -->
+          <div class="hero">
+            <div class="about-intro">
+              <h2>Over Mij</h2>
+              <p class="lead">Ik ben Lynn, CMD-student aan de Hogeschool van Amsterdam met een passie voor frontend development, UX/UI en webdesign. Ik vind het leuk om design en code te combineren en digitale ervaringen te maken die zowel mooi als gebruiksvriendelijk zijn.</p>
+              <p>Naast mijn studie werk ik als freelance designer en developer aan het onderzoeksproject (Inter)facing the Hybrid City, en help ik als student-assistent eerste- en tweedejaars studenten met hun eerste stappen in HTML en CSS.</p>
+            </div>
+            <figure class="portrait">
+              <img src="images/stage.jpg" alt="Lynn ondertekent een document, met haar naam op het scherm erachter" width="675" height="1200" loading="lazy">
+            </figure>
+          </div>
+
+          <div class="about-grid">
+            <div class="block">
+              <h3>Ervaring</h3>
+              <ol class="timeline">
+                <li>
+                  <span class="when">nov 2026 &ndash; nu</span>
+                  <span class="role">Frontend developer &amp; designer (freelance)</span>
+                  <span class="org">Marjolijn Ruyg &middot; (Inter)facing the Hybrid City</span>
+                  <p>Ik werk verder aan het digitale platform van het onderzoeksproject en vertaal abstracte onderzoeksconcepten naar interactieve visualisaties en digitale ervaringen.</p>
+                </li>
+                <li>
+                  <span class="when">nov 2026 &ndash; nu</span>
+                  <span class="role">Student-assistent</span>
+                  <span class="org">Hogeschool van Amsterdam</span>
+                  <p>Ik help eerste- en tweedejaars studenten bij het leren coderen met HTML en CSS, tijdens de lessen en bij technische vragen.</p>
+                </li>
+                <li>
+                  <span class="when">sep &ndash; nov 2026</span>
+                  <span class="role">Stagiair frontend development &amp; design</span>
+                  <span class="org">Marjolijn Ruyg &middot; (Inter)facing the Hybrid City</span>
+                  <p>Ontwerp en bouw van een platform waarin onderzoeksconcepten interactief tot leven komen, met animaties en visualisaties. Afgerond met een <span class="grade">9</span>.</p>
+                </li>
+                <li>
+                  <span class="when">nov 2021 &ndash; nu</span>
+                  <span class="role">Servicemedewerker</span>
+                  <span class="org">Albert Heijn &middot; Veenendaal</span>
+                  <p>Daarnaast mijn BHV-certificaat en diploma Assistent Drogist behaald (2025).</p>
+                </li>
+              </ol>
+            </div>
+
+            <div class="side">
+              <div class="block">
+                <h3>Opleiding</h3>
+                <ul class="edu">
+                  <li><span class="when">2024 &ndash; 2028</span><span class="role">Communication &amp; Multimedia Design</span><span class="org">Hogeschool van Amsterdam</span></li>
+                  <li><span class="when">2022 &ndash; 2024</span><span class="role">Communication &amp; Multimedia Design</span><span class="org">Hogeschool Utrecht</span></li>
+                  <li><span class="when">2025</span><span class="role">Assistent Drogist</span><span class="org">Capabel Onderwijs</span></li>
+                  <li><span class="when">2016 &ndash; 2022</span><span class="role">Havo, E&amp;M</span><span class="org">Christelijk Lyceum Veenendaal</span></li>
+                </ul>
+              </div>
+
+              <div class="block">
+                <h3>Skills</h3>
+                <ul class="skills">
+                  <li>Frontend development</li>
+                  <li>UX/UI design</li>
+                  <li>Webdesign</li>
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                  <li>Astro</li>
+                  <li>Figma</li>
+                  <li>Lesgeven</li>
+                  <li>Problem solving</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="page contact"><!-- Contact content goes here -->
+          <div class="hero">
+            <div class="contact-wrap">
+              <h2>Contact</h2>
+              <p class="lead">Wil je samenwerken, heb je een vraag of ken je een leuke plek voor mij? Stuur me gerust een mailtje.</p>
+
+              <a class="email" href="mailto:l.bolderman@outlook.com">l.bolderman@outlook.com</a>
+
+              <ul class="socials">
+                <li><a href="https://www.linkedin.com/in/lynnbolderman/" target="_blank" rel="noopener">
+                  <span class="net">LinkedIn</span><span class="handle">in/lynnbolderman</span><span class="arrow" aria-hidden="true">&#8599;</span></a></li>
+                <li><a href="https://github.com/lynnb04" target="_blank" rel="noopener">
+                  <span class="net">GitHub</span><span class="handle">@lynnb04</span><span class="arrow" aria-hidden="true">&#8599;</span></a></li>
+                <li><a href="https://codepen.io/lynnb04" target="_blank" rel="noopener">
+                  <span class="net">CodePen</span><span class="handle">@lynnb04</span><span class="arrow" aria-hidden="true">&#8599;</span></a></li>
+              </ul>
+            </div>
+            <figure class="portrait">
+              <img src="images/paard.jpg" alt="Lynn aait een bruin paard bij een weiland" width="900" height="1200" loading="lazy">
+            </figure>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
